@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/((?!game\\.html|favicon\\.ico|.*\\.png|.*\\.ico|.*\\.js|.*\\.css|.*\\.svg|assets/.*).*)",
+      "destination": "/index.html"
+    }
+  ]
+}
